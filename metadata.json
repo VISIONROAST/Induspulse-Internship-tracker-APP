@@ -1,0 +1,6 @@
+{
+  "name": "IndusPulse - Industrial Career & Intelligence Hub",
+  "description": "AI-powered industrial career intelligence, opportunity discovery, and Industry 4.0 knowledge for engineering students and professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
